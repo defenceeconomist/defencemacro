@@ -256,7 +256,10 @@ def feeds():
             f"https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_RDS_{flow},1.0/{query}?startPeriod={START}&dimensionAtObservation=AllDimensions",
         )
     for freq in ("d", "a"):
-        yield "brent" + freq, "https://www.eia.gov/dnav/pet/hist_xls/RBRTE" + freq + ".xls"
+        yield (
+            "brent" + freq,
+            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + freq.upper() + "COILBRENTEU",
+        )
     yield (
         "rates",
         "https://api.frankfurter.dev/v2/rates?base=USD&from=" + str(TODAY - timedelta(days=35)),

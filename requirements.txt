@@ -1,4 +1,3 @@
 Babel==2.19.0
 pycountry==26.2.16
 requests==2.34.2
-xlrd==2.0.2

@@ -10,7 +10,6 @@ from datetime import date
 from io import StringIO
 
 import pycountry
-import xlrd
 from babel.numbers import get_territory_currencies
 from catalogue import OECD, START, TODAY, WDI
 
@@ -161,16 +160,14 @@ def validate(key, raw):
         require(sum(c == "GBP" for c, _, _ in rows) >= 5 and len(rows) > 1000, "Incomplete rates")
         return rows
     require(key in ("brenta", "brentd"), "Unknown provider")
-    book = xlrd.open_workbook(file_contents=raw)
-    sheet = book.sheet_by_name("Data 1")
-    require(sheet.cell_value(1, 1) == "RBRTE" and "Brent" in sheet.cell_value(2, 1), "Wrong oil series")
+    series = key[-1].upper() + "COILBRENTEU"
+    table = csv.DictReader(StringIO(raw.decode("utf-8-sig")))
+    require(table.fieldnames == ["observation_date", series], "Wrong Brent series")
     rows = []
-    for i in range(3, sheet.nrows):
-        stamp = xlrd.xldate_as_datetime(sheet.cell_value(i, 0), book.datemode).date()
-        if START <= stamp.year and stamp <= TODAY and sheet.cell_value(i, 1) != "":
-            rows.append(
-                ("BRENT" if key == "brentd" else "BRENT-AVG", stamp, finite(sheet.cell_value(i, 1)))
-            )
+    for row in table:
+        stamp = date.fromisoformat(row["observation_date"])
+        if START <= stamp.year and stamp <= TODAY and row[series].strip() not in ("", "."):
+            rows.append(("BRENT" if key == "brentd" else "BRENT-AVG", stamp, finite(row[series])))
     require(len(rows) >= (3000 if key == "brentd" else 14), "Short Brent history")
     return rows
 
