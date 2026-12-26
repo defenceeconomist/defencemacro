@@ -1,8 +1,5 @@
-import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
+"""Fetch and validate observations from public providers."""
 
-"""Validation for the public APIs and annual workbooks."""
 import csv
 import json
 import math
@@ -10,8 +7,11 @@ from datetime import date
 from io import StringIO
 
 import pycountry
+import requests
 from babel.numbers import get_territory_currencies
 from catalogue import OECD, START, TODAY, WDI
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 ATLAS_IDS = {"KOS": "XKX", "SDS": "SSD", "PSX": "PSE"}
 NAMES = {
@@ -160,15 +160,23 @@ def validate(key, raw):
         require(sum(c == "GBP" for c, _, _ in rows) >= 5 and len(rows) > 1000, "Incomplete rates")
         return rows
     require(key in ("brenta", "brentd"), "Unknown provider")
-    series = key[-1].upper() + "COILBRENTEU"
-    table = csv.DictReader(StringIO(raw.decode("utf-8-sig")))
-    require(table.fieldnames == ["observation_date", series], "Wrong Brent series")
+    daily = key == "brentd"
     rows = []
+    table = csv.DictReader(StringIO(raw.decode("utf-8-sig")))
+    fred = ["observation_date", key[-1].upper() + "COILBRENTEU"]
+    require(table.fieldnames in (["Date", "Price"], fred), "Wrong Brent series")
+    period, value = table.fieldnames
     for row in table:
-        stamp = date.fromisoformat(row["observation_date"])
-        if START <= stamp.year and stamp <= TODAY and row[series].strip() not in ("", "."):
-            rows.append(("BRENT" if key == "brentd" else "BRENT-AVG", stamp, finite(row[series])))
-    require(len(rows) >= (3000 if key == "brentd" else 14), "Short Brent history")
+        stamp = date.fromisoformat(row[period])
+        if not daily:
+            # FRED and DataHub use different dates to identify the same reporting year.
+            stamp = date(stamp.year, 1, 1)
+        if START <= stamp.year and stamp <= TODAY and row[value].strip() not in ("", "."):
+            rows.append(("BRENT" if daily else "BRENT-AVG", stamp, finite(row[value])))
+    require(len(rows) >= (3000 if daily else 14), "Short Brent history")
+    require(len(set(r[1] for r in rows)) == len(rows), "Duplicate Brent observations")
+    require(min(r[1] for r in rows).year == START, "Missing first year")
+    require(all(r[2] > 0 for r in rows), "Invalid Brent price")
     return rows
 
 
@@ -178,7 +186,7 @@ def fetch(key, url):
         session.mount("https://", HTTPAdapter(max_retries=retry))
         res = session.get(
             url,
-            timeout=(10, 60),
+            timeout=(10, 12 if key.startswith("brent") else 60),
             headers={
                 "Accept": "text/csv" if key in OECD else "*/*",
                 "User-Agent": "DefenceMacro/1.0 research dashboard",

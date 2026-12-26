@@ -6,6 +6,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime
 from pathlib import Path
 
+from requests import RequestException
+
 from catalogue import INDICATORS, OECD, START, TODAY, WDI, feeds, metric
 from providers import ATLAS_IDS, fetch, finite, require, validate
 from widget import write_widget
@@ -16,9 +18,18 @@ ATLAS = "https://defenceeconomist.github.io/atlas-spending/data/sipri.json"
 
 def read_feed(pair):
     key, url = pair
-    raw = fetch(key, url)
-    rows = validate(key, raw)
     stamp = {"fetched": str(TODAY)}
+    try:
+        raw = fetch(key, url)
+        rows = validate(key, raw)
+    except (RequestException, ValueError, KeyError, TypeError):
+        if key not in ("brentd", "brenta"):
+            raise
+        mirror = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + key[-1].upper() + "COILBRENTEU"
+        print(key, "using the FRED copy of EIA prices", flush=True)
+        raw = fetch(key, mirror)
+        rows = validate(key, raw)
+        stamp["mirror"] = mirror
     if key in WDI:
         stamp["vintage"] = json.loads(raw)[0]["lastupdated"]
     print(key, len(rows), flush=True)

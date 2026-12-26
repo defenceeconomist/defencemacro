@@ -255,10 +255,10 @@ def feeds():
             key,
             f"https://sdmx.oecd.org/public/rest/data/OECD.STI.STP,DSD_RDS_{flow},1.0/{query}?startPeriod={START}&dimensionAtObservation=AllDimensions",
         )
-    for freq in ("d", "a"):
+    for freq, name in (("d", "daily"), ("a", "year")):
         yield (
             "brent" + freq,
-            "https://fred.stlouisfed.org/graph/fredgraph.csv?id=" + freq.upper() + "COILBRENTEU",
+            f"https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-{name}.csv",
         )
     yield (
         "rates",
