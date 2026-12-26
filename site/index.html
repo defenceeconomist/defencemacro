@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#10273f" />
+    <meta name="description" content="Compare defence expenditure, personnel, economic indicators, R&amp;D and governance across 218 economies on an interactive world map." />
+    <link rel="canonical" href="https://defenceeconomist.github.io/defencemacro/" />
+    <title>Defence Macro · Global overview</title>
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="stylesheet" href="assets/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="assets/leaflet.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to dashboard</a>
+    <header>
+      <div class="wrap mast">
+        <a class="brand" href="#overview"
+          ><img src="assets/mark.svg" width="34" height="34" alt="" />Defence <strong>Macro</strong></a
+        >
+        <nav aria-label="Dashboard">
+          <a href="#overview">Overview</a><a href="#rankings">Rankings</a><a href="#markets">Markets</a
+          ><a href="#sources">Sources</a>
+        </nav>
+        <div class="topmeta">
+          <a id="updated" href="#sources"></a
+          ><a class="portal" href="../observatory/">Observatory <span data-icon="out"></span></a>
+        </div>
+      </div>
+    </header>
+    <div id="ticker" class="strip"><div id="quotes" class="wrap"></div></div>
+    <main id="main" class="wrap">
+      <p id="status" role="status">Loading the latest snapshot…</p>
+      <p id="warning" hidden></p>
+      <div id="app" hidden>
+        <div class="titlebar">
+          <h1 id="heading"></h1>
+          <div id="country-tools" class="tools">
+            <button id="choose" aria-haspopup="dialog"></button>
+            <button id="compare" aria-haspopup="dialog"></button>
+            <button id="clear" class="square" title="Remove comparison" aria-label="Remove comparison" hidden>
+              <span data-icon="x"></span>
+            </button>
+          </div>
+        </div>
+        <section id="overview" hidden aria-label="Map and country comparison">
+          <div class="hero">
+            <article class="panel map-panel" id="map-panel">
+              <div class="map-header">
+                <label class="measure" title="Choose a map indicator"
+                  ><span data-icon="layers"></span><span class="sr">Map indicator</span
+                  ><select id="metric"></select
+                ></label>
+                <div class="year-group">
+                  <button id="prev" class="square" aria-label="Previous year">
+                    <span data-icon="left"></span>
+                  </button>
+                  <select id="year" aria-label="Map year"></select>
+                  <button id="next" class="square" aria-label="Next year">
+                    <span data-icon="right"></span>
+                  </button>
+                </div>
+              </div>
+              <div id="mapframe">
+                <div
+                  id="map"
+                  role="region"
+                  aria-label="World map. Use the country selector or rankings for a keyboard alternative."
+                ></div>
+                <div class="maptools">
+                  <button class="square" id="reset" title="Reset world view" aria-label="Reset world view">
+                    <span data-icon="globe"></span>
+                  </button>
+                  <button class="square" id="expand" title="Expand map" aria-label="Expand map">
+                    <span data-icon="expand"></span>
+                  </button>
+                </div>
+              </div>
+              <div class="map-footer">
+                <div id="legend"></div>
+                <div class="timeline">
+                  <span id="start">2010</span
+                  ><input type="range" id="timeline" min="2010" aria-label="Reporting year" /><span
+                    id="end"
+                  ></span
+                  ><button class="text" id="latest">Latest</button>
+                </div>
+              </div>
+            </article>
+            <article class="panel profile" id="profile" aria-label="Country details"></article>
+          </div>
+          <section class="panel table-panel">
+            <div class="section-title">
+              <h2>Country indicators</h2>
+              <div class="tools">
+                <select id="scope" aria-label="Indicator table period">
+                  <option value="latest">Latest available</option>
+                  <option value="year">Map year</option>
+                </select>
+                <button id="download"><span data-icon="download"></span>CSV</button>
+              </div>
+            </div>
+            <div id="groups" class="pills" aria-label="Indicator categories"></div>
+            <div class="scroll"><table id="indicators"></table></div>
+          </section>
+        </section>
+        <section id="rankings" hidden>
+          <div class="panel table-panel">
+            <div class="filters">
+              <label>Indicator<select id="rank-metric"></select></label>
+              <label>Year<select id="rank-year"></select></label>
+              <label
+                >Region<select id="region">
+                  <option value="">All regions</option>
+                </select></label
+              >
+              <label>Search<input id="rank-search" type="search" placeholder="Country or code" /></label>
+              <button id="rank-csv"><span data-icon="download"></span>CSV</button>
+            </div>
+            <p id="rank-note" class="caption"></p>
+            <div class="scroll"><table id="rank-table"></table></div>
+          </div>
+        </section>
+        <section id="markets" hidden>
+          <div id="market-head" class="market-head"></div>
+          <div class="panel table-panel">
+            <div class="section-title">
+              <h2>Exchange rates</h2>
+              <div class="tools">
+                <select id="base" aria-label="Base currency">
+                  <option value="USD">Per US dollar</option>
+                  <option value="GBP">Per pound sterling</option></select
+                ><button id="market-csv"><span data-icon="download"></span>CSV</button>
+              </div>
+            </div>
+            <div class="market-filter">
+              <input
+                type="search"
+                id="fx-search"
+                aria-label="Filter exchange rates"
+                placeholder="Currency or country"
+              /><span id="fx-info" class="muted"></span>
+            </div>
+            <div class="scroll"><table id="fx-table"></table></div>
+          </div>
+        </section>
+        <section id="sources" hidden></section>
+      </div>
+    </main>
+    <footer class="wrap">
+      <span>Defence Macro · <a href="../observatory/">Defence Economics Observatory</a></span
+      ><a href="#sources">Data sources &amp; methodology</a>
+    </footer>
+    <dialog id="picker" aria-labelledby="picker-title">
+      <div class="section-title">
+        <h2 id="picker-title"></h2>
+        <button class="square" id="close-picker" aria-label="Close"><span data-icon="x"></span></button>
+      </div>
+      <label class="search"
+        ><span data-icon="search"></span
+        ><input
+          type="search"
+          id="query"
+          autocomplete="off"
+          placeholder="Search countries or codes"
+          aria-label="Search countries or codes"
+      /></label>
+      <div id="options"></div>
+    </dialog>
+    <dialog id="detail" aria-labelledby="detail-title">
+      <div class="section-title">
+        <h2 id="detail-title"></h2>
+        <button class="square" id="close-detail" aria-label="Close"><span data-icon="x"></span></button>
+      </div>
+      <div id="detail-body"></div>
+    </dialog>
+  </body>
+</html>

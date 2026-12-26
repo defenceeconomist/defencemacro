@@ -1,0 +1,772 @@
+{
+  "regular": {
+    "name": "UK Regular Forces",
+    "group": "Personnel",
+    "unit": "personnel",
+    "link": "https://www.gov.uk/government/statistics/quarterly-service-personnel-statistics-2026/quarterly-service-personnel-statistics-1-october-2026",
+    "vintage": "2026-12-03",
+    "data": {
+      "2015": [
+        152153,
+        {
+          "scope": "Table 1 · R10",
+          "period": "1 Oct 2015"
+        }
+      ],
+      "2016": [
+        150250,
+        {
+          "scope": "Table 1 · V10",
+          "period": "1 Oct 2016"
+        }
+      ],
+      "2017": [
+        147525,
+        {
+          "scope": "Table 1 · Z10",
+          "period": "1 Oct 2017"
+        }
+      ],
+      "2018": [
+        144898,
+        {
+          "scope": "Table 1 · AD10",
+          "period": "1 Oct 2018"
+        }
+      ],
+      "2019": [
+        144653,
+        {
+          "scope": "Table 1 · AH10",
+          "period": "1 Oct 2019"
+        }
+      ],
+      "2020": [
+        146331,
+        {
+          "scope": "Table 1 · AL10",
+          "period": "1 Oct 2020"
+        }
+      ],
+      "2021": [
+        149545,
+        {
+          "scope": "Table 1 · AP10",
+          "period": "1 Oct 2021"
+        }
+      ],
+      "2022": [
+        145266,
+        {
+          "scope": "Table 1 · AT10",
+          "period": "1 Oct 2022"
+        }
+      ],
+      "2023": [
+        139492,
+        {
+          "scope": "Table 1 · AY10",
+          "period": "1 Oct 2023"
+        }
+      ],
+      "2024": [
+        136861,
+        {
+          "scope": "Table 1 · BC10",
+          "period": "1 Oct 2024"
+        }
+      ],
+      "2025": [
+        137102,
+        {
+          "scope": "Table 1 · BG10",
+          "period": "1 Oct 2025"
+        }
+      ],
+      "2026": [
+        138666,
+        {
+          "scope": "Table 1 · BK10",
+          "period": "1 Oct 2026"
+        }
+      ]
+    },
+    "note": "UK MOD strength on 1 October. Regular personnel only, excluding Gurkhas."
+  },
+  "reserve": {
+    "name": "UK Reserve Forces",
+    "group": "Personnel",
+    "unit": "personnel",
+    "link": "https://www.gov.uk/government/statistics/quarterly-service-personnel-statistics-2026/quarterly-service-personnel-statistics-1-october-2026",
+    "vintage": "2026-12-03",
+    "data": {
+      "2015": [
+        85699,
+        {
+          "scope": "Table 8a · S9",
+          "period": "1 Oct 2015"
+        }
+      ],
+      "2016": [
+        86822,
+        {
+          "scope": "Table 8a · X9",
+          "period": "1 Oct 2016"
+        }
+      ],
+      "2017": [
+        87599,
+        {
+          "scope": "Table 8a · AB9",
+          "period": "1 Oct 2017"
+        }
+      ],
+      "2018": [
+        84755,
+        {
+          "scope": "Table 8a · AF9",
+          "period": "1 Oct 2018"
+        }
+      ],
+      "2019": [
+        84072,
+        {
+          "scope": "Table 8a · AJ9",
+          "period": "1 Oct 2019"
+        }
+      ],
+      "2020": [
+        82303,
+        {
+          "scope": "Table 8a · AN9",
+          "period": "1 Oct 2020"
+        }
+      ],
+      "2021": [
+        79213,
+        {
+          "scope": "Table 8a · AR9",
+          "period": "1 Oct 2021"
+        }
+      ],
+      "2022": [
+        75955,
+        {
+          "scope": "Table 8a · AV9",
+          "period": "1 Oct 2022"
+        }
+      ],
+      "2023": [
+        74648,
+        {
+          "scope": "Table 8a · BA9",
+          "period": "1 Oct 2023"
+        }
+      ],
+      "2024": [
+        74369,
+        {
+          "scope": "Table 8a · BE9",
+          "period": "1 Oct 2024"
+        }
+      ],
+      "2025": [
+        73661,
+        {
+          "scope": "Table 8a · BI9",
+          "period": "1 Oct 2025"
+        }
+      ],
+      "2026": [
+        73023,
+        {
+          "scope": "Table 8a · BM9",
+          "period": "1 Oct 2026"
+        }
+      ]
+    },
+    "note": "UK MOD strength on 1 October. Tri-service reserve strength, including ex-regular, volunteer, sponsored and university reserves."
+  },
+  "submarines": {
+    "name": "UK · Royal Navy Submarine Service",
+    "group": "Sea",
+    "unit": "vessels",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        10,
+        {
+          "scope": "Table 1 · C7",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        10,
+        {
+          "scope": "Table 1 · E7",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        10,
+        {
+          "scope": "Table 1 · G7",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        9,
+        {
+          "scope": "Table 1 · I7",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        9,
+        {
+          "scope": "Table 1 · K7",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "surface": {
+    "name": "UK · Royal Navy Surface Fleet",
+    "group": "Sea",
+    "unit": "vessels",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        62,
+        {
+          "scope": "Table 1 · C10",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        59,
+        {
+          "scope": "Table 1 · E10",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        57,
+        {
+          "scope": "Table 1 · G10",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        57,
+        {
+          "scope": "Table 1 · I10",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        52,
+        {
+          "scope": "Table 1 · K10",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "carriers": {
+    "name": "UK · Aircraft Carriers",
+    "group": "Sea",
+    "unit": "vessels",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        2,
+        {
+          "scope": "Table 1 · C11",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        2,
+        {
+          "scope": "Table 1 · E11",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        2,
+        {
+          "scope": "Table 1 · G11",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        2,
+        {
+          "scope": "Table 1 · I11",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        2,
+        {
+          "scope": "Table 1 · K11",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "destroyers": {
+    "name": "UK · Destroyers",
+    "group": "Sea",
+    "unit": "vessels",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        6,
+        {
+          "scope": "Table 1 · C13",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        6,
+        {
+          "scope": "Table 1 · E13",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        6,
+        {
+          "scope": "Table 1 · G13",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        6,
+        {
+          "scope": "Table 1 · I13",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        6,
+        {
+          "scope": "Table 1 · K13",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "frigates": {
+    "name": "UK · Frigates",
+    "group": "Sea",
+    "unit": "vessels",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        12,
+        {
+          "scope": "Table 1 · C14",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        12,
+        {
+          "scope": "Table 1 · E14",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        11,
+        {
+          "scope": "Table 1 · G14",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        11,
+        {
+          "scope": "Table 1 · I14",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        7,
+        {
+          "scope": "Table 1 · K14",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "mbt": {
+    "name": "UK · Challenger 2 Main Battle Tank",
+    "group": "Land",
+    "unit": "units",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2025": [
+        288,
+        {
+          "scope": "Table 5 · B12",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        285,
+        {
+          "scope": "Table 5 · C12",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Excludes vehicles used exclusively for training or ceremonial purposes."
+  },
+  "afv": {
+    "name": "UK · Armoured Fighting Vehicles",
+    "group": "Land",
+    "unit": "units",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2025": [
+        1055,
+        {
+          "scope": "Table 5 · B9",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        1024,
+        {
+          "scope": "Table 5 · C9",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Excludes vehicles used exclusively for training or ceremonial purposes."
+  },
+  "apc": {
+    "name": "UK · Armoured Personnel Carriers",
+    "group": "Land",
+    "unit": "units",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2025": [
+        997,
+        {
+          "scope": "Table 5 · B22",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        981,
+        {
+          "scope": "Table 5 · C22",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Excludes vehicles used exclusively for training or ceremonial purposes."
+  },
+  "artillery": {
+    "name": "UK · Artillery",
+    "group": "Land",
+    "unit": "units",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2025": [
+        236,
+        {
+          "scope": "Table 5 · B26",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        219,
+        {
+          "scope": "Table 5 · C26",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Excludes vehicles used exclusively for training or ceremonial purposes."
+  },
+  "fixed": {
+    "name": "UK · Fixed wing Platforms",
+    "group": "Air",
+    "unit": "aircraft",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        551,
+        {
+          "scope": "Table 7 · C8",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        559,
+        {
+          "scope": "Table 7 · E8",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        551,
+        {
+          "scope": "Table 7 · G8",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        504,
+        {
+          "scope": "Table 7 · I8",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        507,
+        {
+          "scope": "Table 7 · K8",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "lightning": {
+    "name": "UK · Lightning",
+    "group": "Air",
+    "unit": "aircraft",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        26,
+        {
+          "scope": "Table 7 · C20",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        31,
+        {
+          "scope": "Table 7 · E20",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        35,
+        {
+          "scope": "Table 7 · G20",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        37,
+        {
+          "scope": "Table 7 · I20",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        47,
+        {
+          "scope": "Table 7 · K20",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "typhoon": {
+    "name": "UK · Typhoon",
+    "group": "Air",
+    "unit": "aircraft",
+    "link": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026",
+    "vintage": "2026-08-20",
+    "data": {
+      "2022": [
+        137,
+        {
+          "scope": "Table 7 · C24",
+          "period": "1 Apr 2022"
+        }
+      ],
+      "2023": [
+        137,
+        {
+          "scope": "Table 7 · E24",
+          "period": "1 Apr 2023"
+        }
+      ],
+      "2024": [
+        137,
+        {
+          "scope": "Table 7 · G24",
+          "period": "1 Apr 2024"
+        }
+      ],
+      "2025": [
+        129,
+        {
+          "scope": "Table 7 · I24",
+          "period": "1 Apr 2025"
+        }
+      ],
+      "2026": [
+        124,
+        {
+          "scope": "Table 7 · K24",
+          "period": "1 Apr 2026"
+        }
+      ]
+    },
+    "note": "MOD holdings on 1 April. Total holdings include equipment outside service. Categories can overlap."
+  },
+  "mod": {
+    "vintage": "2026-12-03",
+    "data": {
+      "2010": [
+        1752.0,
+        {
+          "period": "2009/10",
+          "scope": "Table 5a · H13"
+        }
+      ],
+      "2011": [
+        1693.0,
+        {
+          "period": "2010/11",
+          "scope": "Table 5a · H14",
+          "flag": "Series break"
+        }
+      ],
+      "2012": [
+        1306.0,
+        {
+          "period": "2011/12",
+          "scope": "Table 5a · H15"
+        }
+      ],
+      "2013": [
+        1460.0,
+        {
+          "period": "2012/13",
+          "scope": "Table 5a · H16"
+        }
+      ],
+      "2014": [
+        1516.0,
+        {
+          "period": "2013/14",
+          "scope": "Table 5a · H17"
+        }
+      ],
+      "2015": [
+        1704.0,
+        {
+          "period": "2014/15",
+          "scope": "Table 5a · H18"
+        }
+      ],
+      "2016": [
+        1636.0,
+        {
+          "period": "2015/16",
+          "scope": "Table 5a · H19"
+        }
+      ],
+      "2017": [
+        1623.0,
+        {
+          "period": "2016/17",
+          "scope": "Table 5a · H20"
+        }
+      ],
+      "2018": [
+        1634.0,
+        {
+          "period": "2017/18",
+          "scope": "Table 5a · H21"
+        }
+      ],
+      "2019": [
+        1647.0,
+        {
+          "period": "2018/19",
+          "scope": "Table 5a · H22",
+          "flag": "Series break"
+        }
+      ],
+      "2020": [
+        1017.0,
+        {
+          "period": "2019/20",
+          "scope": "Table 5a · H23"
+        }
+      ],
+      "2021": [
+        1066.0,
+        {
+          "period": "2020/21",
+          "scope": "Table 5a · H24"
+        }
+      ],
+      "2022": [
+        1834.0,
+        {
+          "period": "2021/22",
+          "scope": "Table 5a · H25"
+        }
+      ],
+      "2023": [
+        2051.0,
+        {
+          "period": "2022/23",
+          "scope": "Table 5a · H26"
+        }
+      ],
+      "2024": [
+        2645.0,
+        {
+          "period": "2023/24",
+          "scope": "Table 5a · H27"
+        }
+      ],
+      "2025": [
+        3071.0,
+        {
+          "period": "2024/25",
+          "scope": "Table 5a · H28"
+        }
+      ],
+      "2026": [
+        3280.0,
+        {
+          "period": "2025/26",
+          "scope": "Table 5a · H29"
+        }
+      ]
+    }
+  }
+}
